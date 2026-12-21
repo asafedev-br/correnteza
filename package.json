@@ -1,0 +1,16 @@
+{
+  "name": "correnteza",
+  "version": "1.0.0",
+  "description": "Gerador de pôsteres: linhas de tinta que correm em volta de uma palavra.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.7",
+    "vitest": "^3.2.7"
+  }
+}

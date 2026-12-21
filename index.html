@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>correnteza: pôsteres de tinta em volta de uma palavra</title>
+<meta name="description" content="Digite uma palavra e baixe um pôster único: linhas de tinta correm em volta das letras. Tudo no navegador.">
+<meta name="theme-color" content="#1d4ed1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M3 9c8-7 16 7 26 0' stroke='%23ff48a0'/%3E%3Cpath d='M3 17c8-7 16 7 26 0M3 25c8-7 16 7 26 0' stroke='%231d4ed1'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Familjen+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<main>
+  <section class="bench" aria-label="Controles">
+    <h1>correnteza</h1>
+    <p>Escreva uma palavra. A tinta contorna as letras, e cada semente dá um pôster diferente.</p>
+    <form id="form">
+      <label class="field">Palavra<input type="text" name="word" maxlength="12" autocomplete="off" spellcheck="false"></label>
+      <fieldset><legend>Tintas</legend><div id="palettes" class="swatches"></div></fieldset>
+      <label class="field">Espaço entre linhas<input type="range" name="spacing" min="6" max="22"></label>
+      <label class="field">Agitação<input type="range" name="turns" min="4" max="30"></label>
+      <label class="field">Semente<input type="number" name="seed" min="0" max="999999" inputmode="numeric"></label>
+    </form>
+    <div class="actions">
+      <button type="button" class="primary" id="new">Nova corrente</button>
+      <button type="button" id="save">Baixar PNG</button>
+      <button type="button" id="share">Copiar link</button>
+    </div>
+    <p id="status" role="status"></p>
+    <p class="foot"><a href="https://github.com/asafedev-br/correnteza">Código no GitHub</a></p>
+  </section>
+  <section class="wall" aria-label="Pôster">
+    <canvas id="poster" width="1200" height="1600" role="img"></canvas>
+  </section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
